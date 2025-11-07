@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSVP - OCC Ladies Night</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e5b3fe, #ffd6f9);
+      color: #4a0057;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      font-size: 2.8em;
+      color: #800080;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #5e0077;
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      border-radius: 25px;
+      display: inline-block;
+      margin-top: 30px;
+      box-shadow: 0 0 15px rgba(210, 155, 255, 0.5);
+    }
+
+    iframe {
+      border: none;
+      width: 100%;
+      max-width: 600px;
+      height: 500px;
+      border-radius: 20px;
+    }
+
+    a.back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #b366ff;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 5px 15px rgba(128, 0, 128, 0.3);
+    }
+
+    a.back-btn:hover {
+      background: #9933ff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h2>RSVP 💌</h2>
+  <p>Let us know you’re coming — we can’t wait to see you! 💕</p>
+
+  <div class="form-container">
+    <iframe id="rsvpForm" src="https://docs.google.com/forms/d/e/1FAIpQLSfEsa9JC42xro0qSmfmzL_ZdRPOQEj6Eam2KnasFEWnGG3_ag/viewform?usp=dialog" width="640" height="520" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+  </div>
+
+  <a href="thankyou.html" class="back-btn">⬅ Submit</a>
+
+  <script>
+    // This script checks if the embedded form has been submitted
+    // and automatically redirects to your thank-you page.
+    const formIframe = document.getElementById('rsvpForm');
+    formIframe.addEventListener('load', () => {
+      try {
+        const iframeDoc = formIframe.contentDocument || formIframe.contentWindow.document;
+        // Google Forms shows this text after submission
+        if (iframeDoc && iframeDoc.body.innerText.includes("Your response has been recorded")) {
+          window.location.href = "thankyou.html";
+        }
+      } catch (e) {
+        // ignore cross-origin errors until form is ready
+      }
+    });
+  </script>
+</body>
+</html>
+

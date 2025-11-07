@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCC Ladies Night</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd6f9, #e5b3fe);
+      color: #4a0057;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    h1 {
+      font-size: 3.2em;
+      position: relative;
+      color: #800080;
+      margin-bottom: 0;
+    }
+
+    h1 span {
+      font-size: 0.5em;
+      position: absolute;
+      right: 5px;
+      top: 20px;
+      background: #ffb6eb;
+      color: #800080;
+      padding: 4px 12px;
+      border-radius: 15px;
+      transform: rotate(10deg);
+      font-style: italic;
+      animation: sparkle 2s infinite ease-in-out;
+    }
+
+    @keyframes sparkle {
+      0% { transform: rotate(10deg) scale(1); opacity: 1; }
+      50% { transform: rotate(10deg) scale(1.15); opacity: 0.7; }
+      100% { transform: rotate(10deg) scale(1); opacity: 1; }
+    }
+
+    p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .message {
+      font-size: 1.3em;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 25px;
+      border-radius: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 15px rgba(210, 155, 255, 0.5);
+    }
+
+    .details {
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 15px;
+      padding: 20px;
+      display: inline-block;
+      margin-top: 10px;
+      box-shadow: 0 0 10px rgba(255, 182, 235, 0.4);
+      font-weight: 500;
+    }
+
+    .details p {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 35px;
+      background: #47057c;
+      color: white;
+      padding: 15px 35px;
+      border-radius: 35px;
+      text-decoration: none;
+      font-size: 1.2em;
+      font-weight: 600;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(128, 0, 128, 0.2);
+    }
+
+    .btn:hover {
+      background: #b366ff;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.95em;
+      color: #5e0077;
+    }
+  </style>
+</head>
+<body>
+  <h1>OCC Ladies Night <span>✨ Second Edition ✨</span></h1>
+
+  <div class="message">
+    <p>It’s the second edition of <strong>Oslo City Church Ladies Night!</strong> 💃  
+    Join us for a <em>fun</em> and <em>authentic</em> evening filled with laughter, connection, and plenty of activities! 🎉💖</p>
+  </div>
+
+  <div class="details">
+    <p>📅 <strong>Date:</strong> Friday, November 14th</p>
+    <p>⏰ <strong>Time:</strong> 5:00 PM</p>
+    <p>📍 <strong>Address:</strong> Tømteveien 120, Skjetten 2013</p>
+    <p>👗 <strong>Dress code:</strong> Pink or Purple 💕💜</p>
+  </div>
+
+  <a href="rsvp.html" class="btn">Yes, I'm in! 💌</a>
+
+  <footer>💖 We can’t wait to see you there! 💖</footer>
+</body>
+</html>
